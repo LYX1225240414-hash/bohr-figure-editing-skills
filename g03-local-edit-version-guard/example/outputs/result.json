@@ -1,0 +1,17 @@
+{
+  "case_id": "G03-DEMO-01",
+  "change_log": null,
+  "final_figure": null,
+  "kind": "local_version_edit",
+  "outputs": {},
+  "pending_fields": [
+    "change_log",
+    "final_figure",
+    "version_chain"
+  ],
+  "rounds_planned": 3,
+  "status": "planned",
+  "task": "localized figure edit with version protection",
+  "uncertainties": [],
+  "version_chain": null
+}
