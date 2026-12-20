@@ -1,0 +1,17 @@
+{
+  "case_id": "G02-DEMO-01",
+  "change_notes": null,
+  "figure": null,
+  "kind": "relation_diagram",
+  "outputs": {},
+  "pending_fields": [
+    "change_notes",
+    "figure",
+    "relation_check"
+  ],
+  "relation_check": null,
+  "rounds_planned": 1,
+  "status": "planned",
+  "task": "relation diagram arrow correction and layout reflow",
+  "uncertainties": []
+}
