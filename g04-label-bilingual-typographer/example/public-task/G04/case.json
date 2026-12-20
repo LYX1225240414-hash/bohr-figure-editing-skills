@@ -1,0 +1,49 @@
+{
+  "case_id": "G04-DEMO-01",
+  "task": "科研绘图｜G04 文字修正与中英双语排版",
+  "figure": "fig_labels_v0.png",
+  "instruction": "按 label_table 修正图中 4 个标签并输出中英双语版本（中文在上、英文在下）；保留所有图形、颜色与箭头不变。",
+  "target_language": "bilingual",
+  "label_table": [
+    {
+      "id": "L1",
+      "location": "左上",
+      "original": "Temprature",
+      "correct": "Temprature 应为 Temperature",
+      "zh": "温度",
+      "en": "Temperature"
+    },
+    {
+      "id": "L2",
+      "location": "中上",
+      "original": "12.4nM",
+      "correct": "12.4 nM",
+      "zh": "浓度",
+      "en": "12.4 nM"
+    },
+    {
+      "id": "L3",
+      "location": "右侧",
+      "original": "37C",
+      "correct": "37 °C",
+      "zh": "温度",
+      "en": "37 °C"
+    },
+    {
+      "id": "L4",
+      "location": "右下",
+      "original": "WT",
+      "correct": "WT",
+      "zh": "野生型",
+      "en": "WT"
+    }
+  ],
+  "allowed_changes": [
+    "仅修正与排版上述标签；其余文字与图形不动"
+  ],
+  "output_contract": {
+    "figure": "更新文字后的图片（目标语言版本）",
+    "label_check": "标签核对结果",
+    "typography_spec": "排版规范"
+  }
+}
