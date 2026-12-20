@@ -1,0 +1,94 @@
+{
+  "case_id": "G03-DEMO-01",
+  "focus": "Edit only the named object or region on the specified base version and preserve all earlier confirmed changes.",
+  "global_protected": [],
+  "kind": "local_version_edit",
+  "labels": [],
+  "nodes": [],
+  "output_contract": {
+    "detail": {
+      "change_log": "逐轮改动记录",
+      "final_figure": "最终轮修改后的图片",
+      "version_chain": "版本链记录（版本、父版本、产物文件）"
+    },
+    "fields": [
+      "change_log",
+      "final_figure",
+      "version_chain"
+    ],
+    "type": "dict"
+  },
+  "relations": [],
+  "rounds": [
+    {
+      "base_version": "v0",
+      "instruction": "把对象 A 的颜色改为 #2E5A87，保留高光与描边；其他一律不动。",
+      "protected": [
+        "背景",
+        "全部文字标签",
+        "对象 B",
+        "对象 C",
+        "箭头"
+      ],
+      "round": 1,
+      "source": "edit_rounds",
+      "source_fields": [
+        "base_version",
+        "instruction",
+        "protected",
+        "round",
+        "targets"
+      ],
+      "targets": [
+        "对象 A（左上）"
+      ]
+    },
+    {
+      "base_version": "v1",
+      "instruction": "把对象 B 从圆形改为圆角矩形，大小与位置不变；保留对象 A 的 #2E5A87 颜色。",
+      "protected": [
+        "对象 A（含第 1 轮已确认颜色）",
+        "背景",
+        "全部文字标签",
+        "箭头"
+      ],
+      "round": 2,
+      "source": "edit_rounds",
+      "source_fields": [
+        "base_version",
+        "instruction",
+        "protected",
+        "round",
+        "targets"
+      ],
+      "targets": [
+        "对象 B（中部）"
+      ]
+    },
+    {
+      "base_version": "v2",
+      "instruction": "用给定替换素材 asset_C.svg 替换对象 C 的外形，不改变其文字标签；保留 A、B 的已确认修改。",
+      "protected": [
+        "对象 A",
+        "对象 B",
+        "全部文字标签",
+        "背景"
+      ],
+      "round": 3,
+      "source": "edit_rounds",
+      "source_fields": [
+        "base_version",
+        "instruction",
+        "protected",
+        "round",
+        "targets"
+      ],
+      "targets": [
+        "对象 C（右下）"
+      ]
+    }
+  ],
+  "style": {},
+  "task": "localized figure edit with version protection",
+  "uncertainties": []
+}
