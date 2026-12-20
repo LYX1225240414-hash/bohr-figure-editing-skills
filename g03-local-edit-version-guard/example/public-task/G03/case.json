@@ -1,0 +1,73 @@
+{
+  "case_id": "G03-DEMO-01",
+  "task": "科研绘图｜G03 局部修改与连续版本保护",
+  "figure": "fig_v0.png",
+  "rounded_versions": [
+    "v0 原图",
+    "v1 对象A颜色",
+    "v2 对象B形状",
+    "v3 对象C素材替换"
+  ],
+  "edit_rounds": [
+    {
+      "round": 1,
+      "base_version": "v0",
+      "targets": [
+        "对象 A（左上）"
+      ],
+      "instruction": "把对象 A 的颜色改为 #2E5A87，保留高光与描边；其他一律不动。",
+      "protected": [
+        "背景",
+        "全部文字标签",
+        "对象 B",
+        "对象 C",
+        "箭头"
+      ]
+    },
+    {
+      "round": 2,
+      "base_version": "v1",
+      "targets": [
+        "对象 B（中部）"
+      ],
+      "instruction": "把对象 B 从圆形改为圆角矩形，大小与位置不变；保留对象 A 的 #2E5A87 颜色。",
+      "protected": [
+        "对象 A（含第 1 轮已确认颜色）",
+        "背景",
+        "全部文字标签",
+        "箭头"
+      ]
+    },
+    {
+      "round": 3,
+      "base_version": "v2",
+      "targets": [
+        "对象 C（右下）"
+      ],
+      "instruction": "用给定替换素材 asset_C.svg 替换对象 C 的外形，不改变其文字标签；保留 A、B 的已确认修改。",
+      "protected": [
+        "对象 A",
+        "对象 B",
+        "全部文字标签",
+        "背景"
+      ]
+    }
+  ],
+  "confirmed_edits": [
+    {
+      "round": 1,
+      "version": "v1",
+      "summary": "对象 A 颜色 #2E5A87"
+    },
+    {
+      "round": 2,
+      "version": "v2",
+      "summary": "对象 B 圆角矩形"
+    }
+  ],
+  "output_contract": {
+    "version_chain": "版本链记录（版本、父版本、产物文件）",
+    "final_figure": "最终轮修改后的图片",
+    "change_log": "逐轮改动记录"
+  }
+}
