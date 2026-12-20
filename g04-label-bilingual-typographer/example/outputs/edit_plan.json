@@ -1,0 +1,75 @@
+{
+  "case_id": "G04-DEMO-01",
+  "focus": "Correct labels, symbols and units, and typeset the requested language version without disturbing the graphics.",
+  "global_protected": [],
+  "kind": "label_typography",
+  "labels": [
+    {
+      "correct": "Temprature 应为 Temperature",
+      "en": "Temperature",
+      "id": "L1",
+      "location": "左上",
+      "original": "Temprature",
+      "row": 1,
+      "zh": "温度"
+    },
+    {
+      "correct": "12.4 nM",
+      "en": "12.4 nM",
+      "id": "L2",
+      "location": "中上",
+      "original": "12.4nM",
+      "row": 2,
+      "zh": "浓度"
+    },
+    {
+      "correct": "37 °C",
+      "en": "37 °C",
+      "id": "L3",
+      "location": "右侧",
+      "original": "37C",
+      "row": 3,
+      "zh": "温度"
+    },
+    {
+      "correct": "WT",
+      "en": "WT",
+      "id": "L4",
+      "location": "右下",
+      "original": "WT",
+      "row": 4,
+      "zh": "野生型"
+    }
+  ],
+  "nodes": [],
+  "output_contract": {
+    "detail": {
+      "figure": "更新文字后的图片（目标语言版本）",
+      "label_check": "标签核对结果",
+      "typography_spec": "排版规范"
+    },
+    "fields": [
+      "figure",
+      "label_check",
+      "typography_spec"
+    ],
+    "type": "dict"
+  },
+  "relations": [],
+  "rounds": [
+    {
+      "base_version": null,
+      "instruction": "按 label_table 修正图中 4 个标签并输出中英双语版本（中文在上、英文在下）；保留所有图形、颜色与箭头不变。",
+      "protected": [],
+      "round": 1,
+      "source": "instruction",
+      "source_fields": [],
+      "targets": []
+    }
+  ],
+  "style": {
+    "note": "排版规范"
+  },
+  "task": "label correction and bilingual typesetting",
+  "uncertainties": []
+}
