@@ -1,0 +1,17 @@
+{
+  "asset_map": null,
+  "case_id": "G01-DEMO-01",
+  "figures": null,
+  "kind": "series_style",
+  "outputs": {},
+  "pending_fields": [
+    "asset_map",
+    "figures",
+    "style_config"
+  ],
+  "rounds_planned": 2,
+  "status": "planned",
+  "style_config": null,
+  "task": "series figure style unification",
+  "uncertainties": []
+}
