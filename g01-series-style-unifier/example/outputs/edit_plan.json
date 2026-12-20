@@ -1,0 +1,94 @@
+{
+  "case_id": "G01-DEMO-01",
+  "focus": "Use the case materials and reference style; restyle the series consistently without changing scientific content.",
+  "global_protected": [
+    "Kd = 12.4 nM",
+    "WT",
+    "T338A"
+  ],
+  "kind": "series_style",
+  "labels": [
+    {
+      "row": 1,
+      "value": "Kd = 12.4 nM"
+    },
+    {
+      "row": 2,
+      "value": "WT"
+    },
+    {
+      "row": 3,
+      "value": "T338A"
+    }
+  ],
+  "nodes": [],
+  "output_contract": {
+    "detail": {
+      "asset_map": "素材与对象的对应关系",
+      "figures": "统一风格后的系列图稿文件列表",
+      "style_config": "可复用的样式配置（配色/字体/线宽/图标映射）"
+    },
+    "fields": [
+      "asset_map",
+      "figures",
+      "style_config"
+    ],
+    "type": "dict"
+  },
+  "relations": [],
+  "rounds": [
+    {
+      "base_version": "fig1_系列图.png",
+      "instruction": "把 fig1 中受体图标替换为给定素材 icon_receptor.svg 的同款画法，主色改为 primary #2E5A87；其余对象、标签、箭头保持不变。",
+      "protected": [
+        "配体图标",
+        "全部文字标签",
+        "箭头与连线",
+        "背景"
+      ],
+      "round": 1,
+      "source": "edit_rounds",
+      "source_fields": [
+        "base_version",
+        "instruction",
+        "protected",
+        "round",
+        "targets"
+      ],
+      "targets": [
+        "受体图标（fig1 左上）"
+      ]
+    },
+    {
+      "base_version": "fig2_系列图.png",
+      "instruction": "把 fig2 的受体图标改为与 fig1 统一后的画法和配色，字号对齐 style_reference；不改其他内容。",
+      "protected": [
+        "全部文字标签",
+        "坐标轴",
+        "图例",
+        "背景"
+      ],
+      "round": 2,
+      "source": "edit_rounds",
+      "source_fields": [
+        "base_version",
+        "instruction",
+        "protected",
+        "round",
+        "targets"
+      ],
+      "targets": [
+        "受体图标（fig2 中部）"
+      ]
+    }
+  ],
+  "style": {
+    "items": [
+      "icon_receptor.svg",
+      "icon_ligand.svg",
+      "palette_ref.png"
+    ]
+  },
+  "task": "series figure style unification",
+  "uncertainties": []
+}
