@@ -1,0 +1,69 @@
+{
+  "case_id": "G01-DEMO-01",
+  "task": "科研绘图｜G01 系列图的素材与风格统一",
+  "series_figures": [
+    "fig1_系列图.png",
+    "fig2_系列图.png",
+    "fig3_系列图.png"
+  ],
+  "available_materials": [
+    "icon_receptor.svg",
+    "icon_ligand.svg",
+    "palette_ref.png"
+  ],
+  "style_reference": {
+    "palette_roles": {
+      "primary": "#2E5A87",
+      "secondary": "#E08A3C",
+      "accent": "#6FA8DC",
+      "text": "#3C3C3C"
+    },
+    "font_family": "Arial",
+    "font_sizes_pt": [
+      8,
+      10,
+      12
+    ],
+    "line_width_pt": 1.0
+  },
+  "edit_rounds": [
+    {
+      "round": 1,
+      "base_version": "fig1_系列图.png",
+      "instruction": "把 fig1 中受体图标替换为给定素材 icon_receptor.svg 的同款画法，主色改为 primary #2E5A87；其余对象、标签、箭头保持不变。",
+      "targets": [
+        "受体图标（fig1 左上）"
+      ],
+      "protected": [
+        "配体图标",
+        "全部文字标签",
+        "箭头与连线",
+        "背景"
+      ]
+    },
+    {
+      "round": 2,
+      "base_version": "fig2_系列图.png",
+      "instruction": "把 fig2 的受体图标改为与 fig1 统一后的画法和配色，字号对齐 style_reference；不改其他内容。",
+      "targets": [
+        "受体图标（fig2 中部）"
+      ],
+      "protected": [
+        "全部文字标签",
+        "坐标轴",
+        "图例",
+        "背景"
+      ]
+    }
+  ],
+  "labels_keep_verbatim": [
+    "Kd = 12.4 nM",
+    "WT",
+    "T338A"
+  ],
+  "output_contract": {
+    "figures": "统一风格后的系列图稿文件列表",
+    "style_config": "可复用的样式配置（配色/字体/线宽/图标映射）",
+    "asset_map": "素材与对象的对应关系"
+  }
+}
