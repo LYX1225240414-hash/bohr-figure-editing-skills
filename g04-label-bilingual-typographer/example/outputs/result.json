@@ -1,0 +1,17 @@
+{
+  "case_id": "G04-DEMO-01",
+  "figure": null,
+  "kind": "label_typography",
+  "label_check": null,
+  "outputs": {},
+  "pending_fields": [
+    "figure",
+    "label_check",
+    "typography_spec"
+  ],
+  "rounds_planned": 1,
+  "status": "planned",
+  "task": "label correction and bilingual typesetting",
+  "typography_spec": null,
+  "uncertainties": []
+}
